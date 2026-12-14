@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Propuesta económica · ProvidenceLab · CCO Credibanco</title>
+<meta name="robots" content="noindex,nofollow">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#1C96E8;--lime:#C8F64A;--ink:#0D0D0D;--gray:#9a9a9a;--line:#262626;--card:#161616}
+*{box-sizing:border-box}html,body{margin:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--ink);color:#fff;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+header{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+header img{height:44px;border-radius:6px}header a{color:var(--gray);font-size:14px;text-decoration:none}header a:hover{color:#fff}
+.kick{color:var(--blue);font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.kick:after{content:"";display:block;width:56px;height:3px;background:var(--blue);margin-top:14px}
+h1{font-size:clamp(34px,4.6vw,56px);line-height:1.05;margin:22px 0 14px;font-weight:800;letter-spacing:-.02em}
+h2{font-size:28px;margin:64px 0 8px;font-weight:800}
+.sub{color:#cfcfcf;font-size:17px;line-height:1.5;margin:0 0 22px;max-width:780px}
+.fee{display:grid;grid-template-columns:1.1fr 1fr;gap:22px;margin-top:34px}
+.big{background:var(--blue);border-radius:22px;padding:34px;display:grid;gap:8px;align-content:start}
+.big span{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;opacity:.9}
+.big b{font-size:clamp(44px,6vw,72px);font-weight:800;letter-spacing:-.02em;line-height:1}
+.big small{font-size:16px;opacity:.92;line-height:1.45}
+.big .pill{justify-self:start;margin-top:10px;background:var(--lime);color:var(--ink);font-weight:700;padding:8px 14px;border-radius:999px;font-size:14px}
+.inc{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;display:grid;gap:14px;align-content:start}
+.inc h3{margin:0;font-size:15px;color:var(--gray);letter-spacing:.1em;text-transform:uppercase}
+.inc ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.inc li{display:flex;gap:10px;font-size:16px;line-height:1.4}.inc li:before{content:"✓";color:var(--lime);font-weight:800}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;color:var(--gray);font-weight:600;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:12px 14px;border-bottom:1px solid var(--line)}
+td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.4}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+tr.tot td{font-weight:800;border-bottom:none;font-size:17px}tr.tot td.n{color:var(--lime)}
+.muted{color:var(--gray);font-size:13px}
+.team{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:22px}
+.pp{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.ph{width:100%;aspect-ratio:1/1;flex:none;background:#1e2a33;display:flex;align-items:center;justify-content:center;border-bottom:4px solid var(--blue)}
+.ph img{width:100%;height:100%;object-fit:cover;filter:grayscale(1)}
+.ph i{font-style:normal;font-size:44px;font-weight:800;color:#3b4a55}
+.pp div.t{padding:14px;display:grid;gap:4px}
+.pp b{font-size:16px}.pp span{font-size:13px;color:#cfcfcf;line-height:1.35}
+.pp em{font-style:normal;font-weight:800;color:var(--lime);font-size:22px;margin-top:6px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;gap:6px}
+.box span{color:var(--gray);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.box b{font-size:28px;font-weight:800}.box small{color:#cfcfcf;font-size:14px;line-height:1.45}
+.cmp{margin-top:64px;background:var(--lime);color:var(--ink);border-radius:22px;padding:30px 34px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.cmp b{font-size:clamp(30px,4vw,44px);font-weight:800}.cmp span{font-size:15px;max-width:520px;line-height:1.45}
+footer{border-top:1px solid var(--line);margin-top:64px;padding:24px 0 40px;color:var(--gray);font-size:13px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (max-width:900px){.fee{grid-template-columns:1fr}.team{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><img src="logo-providencelab.png" alt="Providencelab.ai"><a href="index.html">← Volver al inicio</a></header>
+
+<span class="kick">Propuesta económica · Anexo 04</span>
+<h1>Un fee fijo que incluye al equipo, la plataforma y la producción.</h1>
+<p class="sub">Valores en pesos colombianos para 2027, operación de marzo a febrero. Pago a 60 días, como lo pide Credibanco.</p>
+
+<div class="fee">
+<div class="big"><span>Fee mensual de operación</span><b>$44.650.000</b><small>más IVA · $53.133.500 con IVA<br>12 meses: $535.800.000 más IVA</small><span class="pill">1.200 piezas por trimestre incluidas</span></div>
+<div class="inc"><h3>Qué incluye</h3><ul>
+<li>Equipo dedicado a la cuenta, con Danna al 100 %</li>
+<li>Créditos de producción de la plataforma: 550.000 al mes</li>
+<li>Licencia de la plataforma ProvidenceLab y sus siete agentes</li>
+<li>Hosting, nube y mantenimiento</li>
+<li>Herramientas digitales y licencias de diseño</li>
+<li>Administración, pólizas y financiación del pago a 60 días</li>
+<li>Cuatro rondas consolidadas por pieza</li>
+</ul></div>
+</div>
+
+<h2>El equipo</h2>
+<p class="sub">Danna está dedicada al 100 % y es el contacto diario de Mercadeo. Los demás son especialistas con dedicación definida.</p>
+<div class="team">
+<div class="pp"><div class="ph"><img src="equipo/danna.jpg" alt="Danna González"></div><div class="t"><b>Danna González</b><span>Directora de Cliente y Operación</span><em>100 %</em></div></div>
+<div class="pp"><div class="ph"><img src="equipo/ginna.jpg" alt="Ginna Garofolo" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'GG'}))"></div><div class="t"><b>Ginna Garofolo</b><span>Motion, video y acabado</span><em>100 %</em></div></div>
+<div class="pp"><div class="ph"><img src="equipo/alma.jpg" alt="Alma Manrique"></div><div class="t"><b>Alma Manrique</b><span>Directora Creativa y de Marca</span><em>50 %</em></div></div>
+<div class="pp"><div class="ph"><img src="equipo/henry.jpg" alt="Henry Chacón"></div><div class="t"><b>Henry Chacón</b><span>Director de IA y Tecnología</span><em>30 %</em></div></div>
+<div class="pp"><div class="ph"><img src="equipo/andres.jpg" alt="Andrés Galofre" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'AG'}))"></div><div class="t"><b>Andrés Galofre</b><span>Socio · Estrategia y Negocio, gerente del contrato</span><em>15 %</em><span>en sesiones conjuntas</span></div></div>
+<div class="pp"><div class="ph"><img src="equipo/eduardo.jpg" alt="Eduardo Suárez" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'ES'}))"></div><div class="t"><b>Eduardo Suárez</b><span>Socio · Estrategia e Inteligencia</span><em>15 %</em><span>en sesiones conjuntas</span></div></div>
+</div>
+
+<h2>Cómo se compone el fee</h2>
+<table>
+<thead><tr><th>Concepto</th><th class="n">Mensual, sin IVA</th></tr></thead>
+<tbody>
+<tr><td>Equipo dedicado a la cuenta</td><td class="n">$30.600.000</td></tr>
+<tr><td>Créditos de producción de la plataforma, 550.000 al mes</td><td class="n">$5.200.000</td></tr>
+<tr><td>Licencia de la plataforma tecnológica ProvidenceLab</td><td class="n">$1.490.000</td></tr>
+<tr><td>Hosting, nube y mantenimiento de la plataforma y sus agentes</td><td class="n">$1.500.000</td></tr>
+<tr><td>Herramientas digitales y licencias</td><td class="n">$2.000.000</td></tr>
+<tr><td>Administración y finanzas, incluidas las pólizas</td><td class="n">$2.200.000</td></tr>
+<tr><td>Financiación del plazo de pago a 60 días</td><td class="n">$1.660.000</td></tr>
+<tr class="tot"><td>Fee mensual de operación</td><td class="n">$44.650.000</td></tr>
+</tbody></table>
+
+<h2>Fuera del fee, solo si se necesita</h2>
+<div class="grid3">
+<div class="box"><span>Inmersión, febrero de 2027</span><b>$10.000.000</b><small>Una vez. Sesiones con Mercadeo, sistema de marca, plantillas y línea base.</small></div>
+<div class="box"><span>Campaña estratégica</span><b>$32.000.000</b><small>Por campaña nueva, de 2 a 3 al año. Estrategia, concepto y piezas maestras.</small></div>
+<div class="box"><span>Ronda adicional</span><b>$200.000</b><small>Por pieza y ronda, desde la quinta, con aprobación previa.</small></div>
+<div class="box"><span>Bolsa S · 100.000 créditos</span><b>$950.000</b><small>Unas 370 piezas estáticas originales o 180 s de video generativo.</small></div>
+<div class="box"><span>Bolsa M · 250.000 créditos</span><b>$2.300.000</b><small>Unas 930 piezas estáticas originales o 460 s de video generativo.</small></div>
+<div class="box"><span>Bolsa L · 500.000 créditos</span><b>$4.400.000</b><small>Unas 1.860 piezas estáticas originales o 920 s de video generativo.</small></div>
+</div>
+<p class="muted" style="margin-top:14px">La producción externa (foto, rodaje, BTL, impresión) se cotiza aparte con el proveedor. Valores sin IVA.</p>
+
+<div class="cmp"><span>Valor de comparación del Anexo 04: fee de 12 meses, inmersión y dos campañas.</span><b>$609.800.000 + IVA</b></div>
+
+<footer><span>PROVIDENCELAB.AI SAS · NIT 901.976.897-6 · Fuente: Anexo 04, formato económico</span><span>Magic + Tech + IA</span></footer>
+</div>
+</body>
+</html>
