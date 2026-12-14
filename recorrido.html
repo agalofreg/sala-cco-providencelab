@@ -240,8 +240,16 @@ body{background:var(--bg)}
 .brand img{height:34px;border-radius:5px;display:block}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
-</head>
-<body>
+<style id="pl-top-css">
+#pl-top{position:fixed;top:0;left:0;right:0;height:44px;z-index:9999;display:flex;align-items:center;gap:6px;padding:0 14px;background:rgba(13,13,13,.94);backdrop-filter:blur(8px);border-bottom:1px solid #2a2a2a;font:600 13px Inter,Arial,sans-serif;color:#fff;box-sizing:border-box}
+#pl-top img{height:26px;border-radius:4px;display:block;margin-right:8px}
+#pl-top a.p{color:#b9c1c7;text-decoration:none;padding:6px 13px;border-radius:999px;white-space:nowrap;letter-spacing:.02em}
+#pl-top a.p:hover{background:#1f1f1f;color:#fff}
+#pl-top a.p.on{background:#C8F64A;color:#0D0D0D}
+#pl-top .ct{margin-left:auto;color:#6d7780;font-weight:500;font-size:12px;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+@media(max-width:820px){#pl-top .ct{display:none}#pl-top a.p{padding:6px 9px;font-size:12px}}
+body{padding-top:44px}header.top{top:44px!important}.side{top:56px!important}</style></head>
+<body><nav id="pl-top"><a href="index.html"><img src="logo-providencelab.png" alt="ProvidenceLab"></a><a class="p" href="index.html" data-sec="home">Inicio</a><a class="p" href="presentacion.html#reto" data-sec="reto">El reto</a><a class="p on" href="recorrido.html" data-sec="rec">Recorrido</a><a class="p" href="sala.html" data-sec="sala">Plataforma</a><a class="p" href="economica.html" data-sec="eco">Propuesta económica</a><a class="p" href="presentacion.html#valor" data-sec="valor">Valor agregado</a><span class="ct">CCO Credibanco</span></nav>
 <div id="app"><p style="padding:40px">Cargando la sala…</p></div>
 <dialog id="dlg"></dialog>
 <div class="toast" id="toast"></div>
