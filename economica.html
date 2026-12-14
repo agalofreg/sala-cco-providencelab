@@ -39,7 +39,7 @@ tr.tot td{font-weight:800;border-bottom:none;font-size:17px}tr.tot td.n{color:va
 .ph{width:100%;aspect-ratio:1/1;flex:none;background:#1e2a33;display:flex;align-items:center;justify-content:center;border-bottom:4px solid var(--blue)}
 .ph img{width:100%;height:100%;object-fit:cover;filter:grayscale(1)}
 .ph i{font-style:normal;font-size:44px;font-weight:800;color:#3b4a55}
-.pp div.t{padding:14px;display:grid;gap:4px}
+.pp div.t{padding:18px 14px;display:grid;gap:4px;border-top:4px solid var(--blue)}
 .pp b{font-size:16px}.pp span{font-size:13px;color:#cfcfcf;line-height:1.35}
 .pp em{font-style:normal;font-weight:800;color:var(--lime);font-size:22px;margin-top:6px}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
@@ -64,7 +64,7 @@ footer{border-top:1px solid var(--line);margin-top:64px;padding:24px 0 40px;colo
 <div class="big"><span>Fee mensual de operación</span><b>$44.650.000</b><small>más IVA · $53.133.500 con IVA<br>12 meses: $535.800.000 más IVA</small><span class="pill">1.200 piezas por trimestre incluidas</span></div>
 <div class="inc"><h3>Qué incluye</h3><ul>
 <li>Equipo dedicado a la cuenta, con Danna al 100 %</li>
-<li>Créditos de producción de la plataforma: 550.000 al mes</li>
+<li>Créditos de producción de la plataforma (tokens): 550.000 al mes</li>
 <li>Licencia de la plataforma ProvidenceLab y sus siete agentes</li>
 <li>Hosting, nube y mantenimiento</li>
 <li>Herramientas digitales y licencias de diseño</li>
@@ -76,12 +76,12 @@ footer{border-top:1px solid var(--line);margin-top:64px;padding:24px 0 40px;colo
 <h2>El equipo</h2>
 <p class="sub">Danna está dedicada al 100 % y es el contacto diario de Mercadeo. Los demás son especialistas con dedicación definida.</p>
 <div class="team">
-<div class="pp"><div class="ph"><img src="danna.jpg" alt="Danna González"></div><div class="t"><b>Danna González</b><span>Directora de Cliente y Operación</span><em>100 %</em></div></div>
-<div class="pp"><div class="ph"><img src="ginna.jpg" alt="Ginna Garofolo" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'GG'}))"></div><div class="t"><b>Ginna Garofolo</b><span>Motion, video y acabado</span><em>100 %</em></div></div>
-<div class="pp"><div class="ph"><img src="alma.jpg" alt="Alma Manrique"></div><div class="t"><b>Alma Manrique</b><span>Directora Creativa y de Marca</span><em>50 %</em></div></div>
-<div class="pp"><div class="ph"><img src="henry.jpg" alt="Henry Chacón"></div><div class="t"><b>Henry Chacón</b><span>Director de IA y Tecnología</span><em>30 %</em></div></div>
-<div class="pp"><div class="ph"><img src="andres.jpg" alt="Andrés Galofre" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'AG'}))"></div><div class="t"><b>Andrés Galofre</b><span>Socio · Estrategia y Negocio, gerente del contrato</span><em>15 %</em><span>en sesiones conjuntas</span></div></div>
-<div class="pp"><div class="ph"><img src="eduardo.jpg" alt="Eduardo Suárez" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'ES'}))"></div><div class="t"><b>Eduardo Suárez</b><span>Socio · Estrategia e Inteligencia</span><em>15 %</em><span>en sesiones conjuntas</span></div></div>
+<div class="pp"><div class="t"><b>Danna González</b><span>Directora de Cliente y Operación</span><em>100 %</em></div></div>
+<div class="pp"><div class="t"><b>Ginna Garofolo</b><span>Motion, video y acabado</span><em>100 %</em></div></div>
+<div class="pp"><div class="t"><b>Alma Manrique</b><span>Directora Creativa y de Marca</span><em>50 %</em></div></div>
+<div class="pp"><div class="t"><b>Henry Chacón</b><span>Director de IA y Tecnología</span><em>30 %</em></div></div>
+<div class="pp"><div class="t"><b>Andrés Galofre</b><span>Socio · Estrategia y Negocio, gerente del contrato</span><em>15 %</em><span>en sesiones conjuntas</span></div></div>
+<div class="pp"><div class="t"><b>Eduardo Suárez</b><span>Socio · Estrategia e Inteligencia</span><em>15 %</em><span>en sesiones conjuntas</span></div></div>
 </div>
 
 <h2>Cómo se compone el fee</h2>
@@ -98,6 +98,16 @@ footer{border-top:1px solid var(--line);margin-top:64px;padding:24px 0 40px;colo
 <tr class="tot"><td>Fee mensual de operación</td><td class="n">$44.650.000</td></tr>
 </tbody></table>
 
+<h2>Qué son los créditos de producción</h2>
+<p class="sub">Son la unidad con la que la plataforma mide lo que cuesta generar una pieza con IA. Son los "tokens" del fee: no son horas de personas, porque las personas ya están en el equipo. Cada tipo de pieza gasta una cantidad fija de créditos.</p>
+<div class="grid3">
+<div class="box"><span>Pieza estática original</span><b>268 créditos</b><small>Incluye 4 variantes para elegir.</small></div>
+<div class="box"><span>Adaptación de una pieza maestra</span><b>70 créditos</b><small>Otro formato o tamaño de una pieza ya aprobada.</small></div>
+<div class="box"><span>Video generativo táctico</span><b>8.100 créditos</b><small>Por cada 15 segundos.</small></div>
+<div class="box"><span>Motion con plantillas</span><b>0 créditos</b><small>No consume créditos.</small></div>
+<div class="box"><span>Paquete base del fee</span><b>550.000 al mes</b><small>Equivale a unas 2.050 piezas estáticas originales o unos 1.000 segundos de video generativo, o una mezcla de ambos.</small></div>
+<div class="box"><span>Si se agota el paquete</span><b>Bolsas S, M o L</b><small>Completan el mes, con aprobación previa y por escrito de Credibanco. Los créditos de una bolsa no vencen durante el contrato.</small></div>
+</div>
 <h2>Fuera del fee, solo si se necesita</h2>
 <div class="grid3">
 <div class="box"><span>Inmersión, febrero de 2027</span><b>$10.000.000</b><small>Una vez. Sesiones con Mercadeo, sistema de marca, plantillas y línea base.</small></div>
